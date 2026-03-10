@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Showcase</title>
+    <!-- Modern Typography: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="logo">Showcase<span class="dot">.</span></div>
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+            <svg id="icon-sun" class="icon hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg id="icon-moon" class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content fade-in-up">
+            <h1 class="hero-title">Experience <span class="text-gradient">Dynamic</span> Design</h1>
+            <p class="hero-subtitle">Meticulously crafted with glassmorphism, advanced CSS animations, and optimal user interactions.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" id="open-modal-btn">Explore Features</button>
+                <a href="#features" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+        <!-- Decorative glowing orb behind content -->
+        <div class="glow-orb orb-primary"></div>
+        <div class="glow-orb orb-secondary"></div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <h2 class="section-title text-center scroll-animate">Premium Core Features</h2>
+        <div class="cards-grid">
+            <div class="card glass scroll-animate">
+                <div class="card-icon">⚡</div>
+                <h3 class="card-title">Lightning Fast</h3>
+                <p class="card-text">Built entirely without bloated frameworks. Pure HTML, CSS, and JS.</p>
+            </div>
+            <div class="card glass scroll-animate delay-1">
+                <div class="card-icon">🎨</div>
+                <h3 class="card-title">Stunning UI</h3>
+                <p class="card-text">Modern aesthetics leveraging glassmorphism and vibrant gradients.</p>
+            </div>
+            <div class="card glass scroll-animate delay-2">
+                <div class="card-icon">📱</div>
+                <h3 class="card-title">Responsive</h3>
+                <p class="card-text">Flawless experience across all device formats and screen sizes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Form Section -->
+    <section id="contact" class="contact section">
+        <div class="contact-container glass scroll-animate">
+            <div class="contact-info">
+                <h2>Join Our Newsletter</h2>
+                <p>Stay updated with our latest design trends.</p>
+            </div>
+            <form id="newsletter-form" class="form" novalidate>
+                <div class="input-group">
+                    <label for="email_input">Email Address</label>
+                    <input type="email" id="email_input" class="form-control glass" placeholder="hello@example.com" required>
+                    <span class="error-message" id="email-error">Please enter a valid email.</span>
+                </div>
+                <button type="submit" class="btn btn-primary w-full">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Premium Showcase. All rights reserved.</p>
+    </footer>
+
+    <!-- Glass Modal -->
+    <div id="demo-modal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h3>Welcome to the Demo</h3>
+                <button class="btn-close" id="close-modal-btn" aria-label="Close Modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>This modal features a deep glassmorphism blur effect and a smooth scale-in animation.</p>
+                <div class="demo-box gradient-box">Hover Me for Effect!</div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary w-full" id="confirm-modal-btn">Awesome!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
