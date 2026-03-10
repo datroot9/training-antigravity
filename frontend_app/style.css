@@ -3,8 +3,8 @@
    ========================================================================= */
    :root {
     /* Color Palette - HSL values for flexibility */
-    --hue-primary: 0;
-    --hue-secondary: 345;
+    --hue-primary: 145;
+    --hue-secondary: 170;
     
     /* Light Theme */
     --color-bg-light: hsl(var(--hue-primary), 10%, 98%);
@@ -15,7 +15,7 @@
     /* Dark Theme */
     --color-bg-dark: hsl(var(--hue-primary), 20%, 8%);
     --color-text-dark: hsl(var(--hue-primary), 10%, 95%);
-    --color-surface-dark: rgba(30, 20, 20, 0.6);
+    --color-surface-dark: rgba(20, 30, 20, 0.6);
     --color-border-dark: rgba(255, 255, 255, 0.1);
     
     /* Default (Dark is default) */
@@ -149,12 +149,12 @@ body {
 .btn-primary {
     background: var(--gradient-brand);
     color: white;
-    box-shadow: 0 4px 15px rgba(255, 60, 60, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 200, 100, 0.3);
     animation: pulse 2s infinite ease-in-out;
 }
 
 .btn-primary:hover {
-    box-shadow: 0 6px 20px rgba(255, 60, 60, 0.4);
+    box-shadow: 0 6px 20px rgba(0, 200, 100, 0.4);
     animation: none; /* stop pulsing on hover and just scale */
 }
 
@@ -306,7 +306,7 @@ body {
 .card:hover {
     transform: translateY(-10px);
     border-color: var(--color-primary);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2), 0 0 20px rgba(255, 60, 60, 0.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2), 0 0 20px rgba(0, 200, 100, 0.1);
 }
 
 .card-icon {
@@ -352,7 +352,7 @@ body {
 
 .form-control:focus {
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 2px rgba(255, 60, 60, 0.2);
+    box-shadow: 0 0 0 2px rgba(0, 200, 100, 0.2);
 }
 
 .input-group {
@@ -489,9 +489,9 @@ body {
 }
 
 @keyframes pulse {
-    0% { transform: scale(1); box-shadow: 0 4px 15px rgba(255, 60, 60, 0.3); }
-    50% { transform: scale(1.05); box-shadow: 0 4px 25px rgba(255, 60, 60, 0.5); }
-    100% { transform: scale(1); box-shadow: 0 4px 15px rgba(255, 60, 60, 0.3); }
+    0% { transform: scale(1); box-shadow: 0 4px 15px rgba(0, 200, 100, 0.3); }
+    50% { transform: scale(1.05); box-shadow: 0 4px 25px rgba(0, 200, 100, 0.5); }
+    100% { transform: scale(1); box-shadow: 0 4px 15px rgba(0, 200, 100, 0.3); }
 }
 
 @keyframes shine {
